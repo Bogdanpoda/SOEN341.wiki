@@ -27,7 +27,27 @@ The title and header page needs to be updated
 
 ***
 
-Group meeting 3 
+Group meeting 3 Sunday, October 10, 2021
+All members present
+3-hour session
 
-Task to do
-document the summary in corresponding Github issues.
+user stories created 
+assigned story points to each user story created
+worked on creating acceptance tests 
+
+*** 
+
+Group meeting 4 Wednesday, October 20, 2021
+All members present
+3-hour session 
+
+documented the summary of the corresponding issues 
+worked on linking of asking a question and having it show up on the forum page
+worked on creating milestones
+
+
+***
+
+Group meeting 5
+
+TBD
