@@ -14,7 +14,7 @@ Create commits and Pull requests
 
 ***
 
-Group meeting 2 Saturday, September 27, 2021
+Group meeting 2 Monday, September 27, 2021
 All members present
 2-hour session
 
