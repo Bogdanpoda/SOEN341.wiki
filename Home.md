@@ -48,6 +48,18 @@ worked on creating milestones
 
 ***
 
-Group meeting 5
+Group meeting 5 Saturday, November 6, 2021
+All members present 
+2-hour session
 
-TBD
+Discussion about all three core features working.
+Need to work on the front end.
+Brainstorming for the 4th core feature.
+
+
+***
+
+Group meeting 6 Wednesday, November 6, 2021
+Plan for sprint 4
+Create sprint 4 milestone 
+Decide on 4th core feature
