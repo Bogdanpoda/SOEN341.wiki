@@ -61,7 +61,7 @@ Brainstorming for the 4th core feature.
 
 Group meeting 6 Wednesday, November 10, 2021
 All members present
-3-hour session
+4-hour session
 
 Plan for sprint 4
 Create sprint 4 milestone 
