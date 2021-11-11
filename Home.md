@@ -59,7 +59,14 @@ Brainstorming for the 4th core feature.
 
 ***
 
-Group meeting 6 Wednesday, November 6, 2021
+Group meeting 6 Wednesday, November 10, 2021
+All members present
+
 Plan for sprint 4
 Create sprint 4 milestone 
 Decide on 4th core feature
+
+***
+
+Group meeting 7
+TBD
