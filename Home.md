@@ -1,6 +1,9 @@
 Welcome to the SOEN341 wiki!
 https://docs.google.com/spreadsheets/d/1NFf8gKP20g6SANBuo5lKbObCdVxNxf9QVBhtVQe7GK8/edit#gid=0
 
+Project Group Report Template
+https://docs.google.com/document/d/1IKyx-WhWc1FmSVa-lyoo5PsAEPLAZEHO_MuGiLqV4lw/edit?usp=sharing
+
 
 Group meeting 1 Saturday, September 25, 2021
 All members present
