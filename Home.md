@@ -72,5 +72,9 @@ Decide on 4th core feature
 
 ***
 
-Group meeting 7
-TBD
+Group meeting 7 Wednesday, December 1, 2021
+All members present
+3-hour session
+
+Finalized final project
+Ensured website was functioning properly
